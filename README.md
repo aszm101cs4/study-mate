@@ -17,5 +17,6 @@ A study dashboard featuring an Express.js backend proxy for WordsAPI flashcards 
 ```bash
 npm install
 node server.js
+```
 
 Then open `http://localhost:3000` in your web browser.
