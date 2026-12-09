@@ -1,0 +1,25 @@
+{
+  "name": "study-mate",
+  "version": "1.0.0",
+  "description": "A study dashboard featuring an Express.js backend proxy for WordsAPI flashcards and optional Canvas LMS assignment sync, paired with a focus timer and browser Web Audio API soundscapes.",
+  "main": "server.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "node server.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/aszm101cs4/study-mate.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/aszm101cs4/study-mate/issues"
+  },
+  "homepage": "https://github.com/aszm101cs4/study-mate#readme",
+  "dependencies": {
+    "express": "^5.3.0"
+  }
+}

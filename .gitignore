@@ -1,0 +1,10 @@
+notes.md
+.vscode/*
+node_modules/
+
+# environment file (for env var)
+.env
+
+# files for testing code
+testing/
+*.wav
