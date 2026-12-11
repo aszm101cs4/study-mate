@@ -8,9 +8,87 @@
     <link rel="icon" href="assets/img/favicon.ico" type="image/x-icon">
 </head>
 <body>
-    <main>
-        <h1>Study Mate</h1>
-    </main>
+    <div class="container">
+        <header class="header">
+            <h1>Study Mate</h1>
+            <p>Focus Timer, Soundscapes, Task Tracker, and Vocabulary Lookup</p>
+        </header>
+        
+        <section class="card focus-grid">
+            <div>
+                <h2>Timer</h2>
+                <div id="timer-display" class="timer-display">25:00</div>
+                <div class="btn-row">
+                    <button type="button" id="timer-toggle-btn" class="btn-primary">Start Timer</button>
+                    <button type="button" id="timer-reset-btn" class="btn-secondary">Reset</button>
+                </div>
+            </div>
+
+            <div>
+                <h2>Soundscapes</h2>
+                <label class="field">
+                    <span>Sound</span>
+                    <select id="sound-select">
+                        <option value="brown">Warm Brown Noise</option>
+                        <option value="pink">Soft Pink Noise</option>
+                        <option value="tone">Calm 432 Hz Sine Tone</option>
+                    </select>
+                </label>
+
+                <label class="field">
+                    <span>Volume</span>
+                    <input type="range" id="volume-slider" min="0" max="1" step="0.05" value="0.25">
+                </label>
+
+                <label class="checkbox-field">
+                    <input type="checkbox" id="rhythm-toggle">
+                    <span>Gentle study pulse (1 Hz cadence)</span>
+                </label>
+
+                <button type="button" id="audio-toggle-btn" class="btn-secondary full-btn">Play Soundscape</button>
+            </div>
+        </section>
+        
+        <section class="card">
+            <div class="section-top">
+                <h2>Task Tracker</h2>
+                <button type="button" id="load-sample-btn" class="btn-secondary">Load Sample Tasks</button>
+            </div>
+
+            <div class="canvas-row">
+                <input type="text" id="canvas-domain" placeholder="Canvas Domain (ex. katyisd.instructure.com)">
+                <input type="password" id="canvas-token" placeholder="Personal Access Token">
+                <button type="button" id="sync-canvas-btn" class="btn-secondary">Sync Canvas</button>
+            </div>
+            <p id="task-status" class="helper-text">Tasks save automatically in browser storage</p>
+
+            <div class="add-task-row">
+                <input type="text" id="new-task-input" placeholder="Add study task...">
+                <button type="button" id="add-task-btn" class="btn-primary">Add Task</button>
+            </div>
+
+            <ul id="task-list" class="task-list"></ul>
+        </section>
+        
+        <section class="card">
+            <h2>Vocabulary Lookup</h2>
+            <div class="search-row">
+                <input type="text" id="vocab-input" placeholder="Enter word to study (e.g., lucid, cadence)...">
+                <button type="button" id="lookup-vocab-btn" class="btn-primary">Create Flashcard</button>
+            </div>
+            <p id="vocab-status" class="helper-text"></p>
+
+            <div id="flashcard-box" class="flashcard hidden">
+                <div class="flashcard-top">
+                    <h3 id="card-word">Word</h3>
+                    <span id="card-pos" class="badge">pos</span>
+                </div>
+                <p id="card-definition" class="card-definition"></p>
+                <p id="card-example" class="card-example"></p>
+                <div id="card-synonyms" class="synonym-row"></div>
+            </div>
+        </section>
+    </div>
     <script src="app.js"></script>
 </body>
 </html>
